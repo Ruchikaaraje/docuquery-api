@@ -1,0 +1,8 @@
+﻿venv/
+.env
+__pycache__/
+*.pyc
+db.sqlite3
+media/
+qdrant_storage/
+.pytest_cache/
